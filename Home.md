@@ -11,3 +11,4 @@ Los miembros participantes en el proyecto son los siguientes:
 |Pablo Palma Ruiz|[Pablo17p](https://github.com/Pablo17p)|Documentación|
 |Jose Luis Caro Bozzino|[joscarboz](https://github.com/joscarboz)|Código|
 |Rafael Giráldez Liébana|[rafgirlie](https://github.com/rafgirlie)|Documentación/Financiera|
+|Victor Rosado Bornes|[SiiNerGia](https://github.com/SiiNerGia)|Codigo/Exponer|
