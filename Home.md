@@ -1,1 +1,6 @@
-Welcome to the NightTurn wiki!
+# Bienvenidos a la Wiki del proyecto NightTurn.
+
+Los miembros participantes en el proyecto son los siguientes:
+|Nombre y apellidos|Usuario de GitHub|Equipo|
+|---|---|---|
+|Raimundo Flores Cabra|[CavernaryBeast](https://github.com/CavernaryBeast)|----|
