@@ -10,3 +10,4 @@ Los miembros participantes en el proyecto son los siguientes:
 |José Manuel Minuesa Reyes|[Minuke](https://github.com/Minuke)|---|
 |Pablo Palma Ruiz|[Pablo17p](https://github.com/Pablo17p)|Documentación|
 |Jose Luis Caro Bozzino|[joscarboz](https://github.com/joscarboz)|Código|
+|Rafael Giráldez Liébana|[rafgirlie](https://github.com/rafgirlie)|Documentación/Financiera|
