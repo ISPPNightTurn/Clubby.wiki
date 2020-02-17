@@ -8,4 +8,4 @@ Los miembros participantes en el proyecto son los siguientes:
 |Alfonso Manuel Rodríguez Romero|[AlfonsoRodriguezRomero](https://github.com/AlfonsoRodriguezRomero)|----|
 |José Antonio Sosa Cifuentes|[ghostedMonster](https://github.com/ghostedMonster)|---|
 |José Manuel Minuesa Reyes|[Minuke](https://github.com/Minuke)|---|
-|Pablo Palma Ruiz|[Pablo17p](https://github.com/Pablo17p|Documentación|
+|Pablo Palma Ruiz|[Pablo17p](https://github.com/Pablo17p)|Documentación|
