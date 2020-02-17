@@ -12,3 +12,4 @@ Los miembros participantes en el proyecto son los siguientes:
 |Jose Luis Caro Bozzino|[joscarboz](https://github.com/joscarboz)|Código|
 |Rafael Giráldez Liébana|[rafgirlie](https://github.com/rafgirlie)|Documentación/Financiera|
 |Victor Rosado Bornes|[SiiNerGia](https://github.com/SiiNerGia)|Codigo/Exponer|
+|Juan Antonio de la Cruz Charro|[Juanant1998](https://github.com/Juanant1998)|Documentación/Código|
