@@ -3,7 +3,7 @@
 Los miembros participantes en el proyecto son los siguientes:
 |Nombre y apellidos|Usuario de GitHub|Equipo|
 |---|---|---|
-|Raimundo Flores Cabra|[CavernaryBeast](https://github.com/CavernaryBeast)|**Documentación/Gestión**|
+|Raimundo Flores Cabra|[CavernaryBeast](https://github.com/CavernaryBeast)|Documentación/Gestión|
 |Francisco Javier Toro Ferreira|[JaviToro](https://github.com/JaviToro)|**Front-End**|
 |Alfonso Manuel Rodríguez Romero|[AlfonsoRodriguezRomero](https://github.com/AlfonsoRodriguezRomero)|Front-End|
 |José Antonio Sosa Cifuentes|[ghostedMonster](https://github.com/ghostedMonster)|Front-End|
