@@ -8,10 +8,10 @@ Los miembros participantes en el proyecto son los siguientes:
 |Alfonso Manuel Rodríguez Romero|[AlfonsoRodriguezRomero](https://github.com/AlfonsoRodriguezRomero)|Código|
 |José Antonio Sosa Cifuentes|[ghostedMonster](https://github.com/ghostedMonster)|Código|
 |José Manuel Minuesa Reyes|[Minuke](https://github.com/Minuke)|Documentación|
-|Pablo Palma Ruiz|[Pablo17p](https://github.com/Pablo17p)|Documentación/Exponer|
+|Pablo Palma Ruiz|[Pablo17p](https://github.com/Pablo17p)|Documentación/Exposición|
 |Jose Luis Caro Bozzino|[joscarboz](https://github.com/joscarboz)|Código|
 |Rafael Giráldez Liébana|[rafgirlie](https://github.com/rafgirlie)|Documentación/Financiera|
-|Victor Rosado Bornes|[SiiNerGia](https://github.com/SiiNerGia)|Codigo/Exponer|
+|Victor Rosado Bornes|[SiiNerGia](https://github.com/SiiNerGia)|Codigo/Exposición|
 |Juan Antonio de la Cruz Charro|[Juanant1998](https://github.com/Juanant1998)|Documentación/Código|
 |Manuel Recio Real|[ManuelRecio](https://github.com/ManuelRecio)|Diseño/Código|
 |Miguel Bermudo Bayo|[Miguel Bermudo](https://github.com/migberbay)|Código/Processing|
