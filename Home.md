@@ -14,3 +14,4 @@ Los miembros participantes en el proyecto son los siguientes:
 |Victor Rosado Bornes|[SiiNerGia](https://github.com/SiiNerGia)|Codigo/Exponer|
 |Juan Antonio de la Cruz Charro|[Juanant1998](https://github.com/Juanant1998)|Documentación/Código|
 |Manuel Recio Real|[ManuelRecio](https://github.com/ManuelRecio)|Diseño/Código|
+|Miguel Bermudo Bayo|[Miguel Bermudo](https://github.com/migberbay)|Código/Processing|
