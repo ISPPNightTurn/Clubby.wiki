@@ -7,7 +7,7 @@ Los miembros participantes en el proyecto son los siguientes:
 |Francisco Javier Toro Ferreira|[JaviToro](https://github.com/JaviToro)|Diseño|
 |Alfonso Manuel Rodríguez Romero|[AlfonsoRodriguezRomero](https://github.com/AlfonsoRodriguezRomero)|----|
 |José Antonio Sosa Cifuentes|[ghostedMonster](https://github.com/ghostedMonster)|---|
-|José Manuel Minuesa Reyes|[Minuke](https://github.com/Minuke)|Documentación|
+|José Manuel Minuesa Reyes|[Minuke](https://github.com/Minuke)|Documentación/Exponer|
 |Pablo Palma Ruiz|[Pablo17p](https://github.com/Pablo17p)|Documentación|
 |Jose Luis Caro Bozzino|[joscarboz](https://github.com/joscarboz)|Código|
 |Rafael Giráldez Liébana|[rafgirlie](https://github.com/rafgirlie)|Documentación/Financiera|
