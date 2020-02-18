@@ -16,4 +16,4 @@ Los miembros participantes en el proyecto son los siguientes:
 |Manuel Recio Real|[ManuelRecio](https://github.com/ManuelRecio)|Diseño/Código|
 |Miguel Bermudo Bayo|[Miguel Bermudo](https://github.com/migberbay)|Código/Processing|
 |Yassin Lalj El Assri|[YassinETSII](https://github.com/YassinETSII)|Análisis/Código|
-
+|Javier García Fernández|[jvrgarciafernandez](https://github.com/jvrgarciafernandez)|Diseño/Código|
