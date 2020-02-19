@@ -7,7 +7,7 @@ Los miembros participantes en el proyecto son los siguientes:
 |Pablo Palma Ruiz|[Pablo17p](https://github.com/Pablo17p)|**Documentación**/Speaker|
 |José Manuel Minuesa Reyes|[Minuke](https://github.com/Minuke)|Documentación|
 |Rafael Giráldez Liébana|[rafgirlie](https://github.com/rafgirlie)|Documentación/Financiera|
-|Juan Antonio de la Cruz Charro|[Juanant1998](https://github.com/Juanant1998)|Documentación/Código|
+|Juan Antonio de la Cruz Charro|[Juanant1998](https://github.com/Juanant1998)|Documentación/Front-End|
 |Miguel Bermudo Bayo|[Miguel Bermudo](https://github.com/migberbay)|**Back-End**|
 |Jose Luis Caro Bozzino|[joscarboz](https://github.com/joscarboz)|Back-End|
 |Victor Rosado Bornes|[SiiNerGia](https://github.com/SiiNerGia)|Back-End|
