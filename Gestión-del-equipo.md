@@ -14,11 +14,11 @@ Presentaremos ahora los distintos ministerios encargados de las diferentes parte
 |---|---|---|---|---|---|---|---|---|
 |Raimundo Flores|Documentación general, revisión y gestión documental|✔️|✔️|✔️|✔️|❌|❌|✔️|
 * ## Ministerio de Fron-End y Diseño de la aplicación
-### Ministro: 
+### Ministro: Francisco Javier Toro Ferreira
 ### Componentes:
 |Nombre y apellidos|Responsabilidad|L|M|X|J|V|S|D|
 |---|---|---|---|---|---|---|---|---|
-|Rellenar|Rellenar|✔️|✔️|✔️|✔️|❌|❌|✔️|
+|Francisco Javier Toro Ferreira|Diseño general y desarrollo front-end|✔️|✔️|❌|✔️|❌|✔️|✔️|
 * ## Ministerio de Back-End
 ### Ministro: 
 ### Componentes:
