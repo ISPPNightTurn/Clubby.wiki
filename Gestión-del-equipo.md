@@ -1,4 +1,4 @@
-# Usaremos esta página para la Gestión del Equipo de Proyecto.
+# Usaremos esta página para la gestión del equipo de proyecto.
 Hemos adoptado la metodología Scrum para llevar a cabo el proyecto, por tanto tenemos Scrum Master. A parte, tenemos un Project Manager encargado de coordinar a más alto nivel que el Scrum Master a todos los miembros del equipo de proyecto.
 ### Project Manager: Raimundo Flores Cabra
 ### Scrum Master: Yassin Lalj El Assri
@@ -12,13 +12,15 @@ Presentaremos ahora los distintos ministerios encargados de las diferentes parte
 ### Componentes
 |Nombre y apellidos|Responsabilidad|L|M|X|J|V|S|D|
 |---|---|---|---|---|---|---|---|---|
+|Pablo Palma Ruiz|Documentación general, revisión y gestión documental|✔️|❌|❌|✔️|❌|❌|✔️|
 |Raimundo Flores|Documentación general, revisión y gestión documental|✔️|✔️|✔️|✔️|❌|❌|✔️|
+
 * ## Ministerio de Fron-End y Diseño de la aplicación
 ### Ministro: Francisco Javier Toro Ferreira
 ### Componentes:
 |Nombre y apellidos|Responsabilidad|L|M|X|J|V|S|D|
 |---|---|---|---|---|---|---|---|---|
-|Francisco Javier Toro Ferreira|Diseño general y desarrollo front-end|✔️|✔️|❌|✔️|❌|✔️|✔️|
+|Francisco Javier Toro Ferreira|Diseño general y desarrollo front-end|✔️|❌|❌|✔️|❌|✔️|✔️|
 |Alfonso Manuel Rodríguez Romero|Desarrollo front-end|✔️|✔️|❌|✔️|❌|❌|✔️|
 * ## Ministerio de Back-End
 ### Ministro: 
