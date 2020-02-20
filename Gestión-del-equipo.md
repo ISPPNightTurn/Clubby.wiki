@@ -14,6 +14,7 @@ Presentaremos ahora los distintos ministerios encargados de las diferentes parte
 |---|---|---|---|---|---|---|---|---|
 |Pablo Palma Ruiz|Documentación general, revisión y gestión documental|✔️|❌|❌|✔️|❌|❌|✔️|
 |Raimundo Flores|Documentación general, revisión y gestión documental|✔️|✔️|✔️|✔️|❌|❌|✔️|
+|José Antonio Sosa Cifuentes|Documentación general, revisión y gestión documental|✔️|✔️|❌|✔️|✔️|✔️|✔️|
 
 * ## Ministerio de Fron-End y Diseño de la aplicación
 ### Ministro: Francisco Javier Toro Ferreira
