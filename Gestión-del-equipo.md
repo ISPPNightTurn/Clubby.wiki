@@ -19,6 +19,7 @@ Presentaremos ahora los distintos ministerios encargados de las diferentes parte
 |Nombre y apellidos|Responsabilidad|L|M|X|J|V|S|D|
 |---|---|---|---|---|---|---|---|---|
 |Francisco Javier Toro Ferreira|Diseño general y desarrollo front-end|✔️|✔️|❌|✔️|❌|✔️|✔️|
+|Alfonso Manuel Rodríguez Romero|Desarrollo front-end|✔️|✔️|❌|✔️|❌|❌|✔️|
 * ## Ministerio de Back-End
 ### Ministro: 
 ### Componentes:
