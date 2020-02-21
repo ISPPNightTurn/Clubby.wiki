@@ -32,7 +32,7 @@ Presentaremos ahora los distintos ministerios encargados de las diferentes parte
 ### Componentes:
 |Nombre y apellidos|Responsabilidad|L|M|X|J|V|S|D|
 |---|---|---|---|---|---|---|---|---|
-|Rellenar|Rellenar|✔️|✔️|✔️|✔️|❌|❌|✔️|
+|Victor Rosado Bornes|Desarrollo back end|✔️|✔️|✔️|✔️|❌|❌|✔️|
 ---
 
 
