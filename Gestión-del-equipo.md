@@ -25,6 +25,7 @@ Presentaremos ahora los distintos ministerios encargados de las diferentes parte
 |Francisco Javier Toro Ferreira|Diseño general y desarrollo front-end|✔️|❌|❌|✔️|❌|✔️|✔️|
 |Alfonso Manuel Rodríguez Romero|Desarrollo front-end|✔️|✔️|❌|✔️|❌|❌|✔️|
 |José Antonio Sosa Cifuentes|Desarrollo front-end|✔️|✔️|❌|✔️|✔️|✔️|✔️|
+|Manuel Recio Real|Desarrollo front-end|✔️|✔️|❌|✔️|❌|❌|✔️|
 
 * ## Ministerio de Back-End
 ### Ministro: 
