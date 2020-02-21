@@ -16,6 +16,7 @@ Presentaremos ahora los distintos ministerios encargados de las diferentes parte
 |Pablo Palma Ruiz|Documentación general, revisión y gestión documental|✔️|❌|❌|✔️|❌|❌|✔️|
 |Raimundo Flores|Documentación general, revisión y gestión documental|✔️|✔️|✔️|✔️|❌|❌|✔️|
 |José Antonio Sosa Cifuentes|Documentación general, revisión y gestión documental|✔️|✔️|❌|✔️|✔️|✔️|✔️|
+|Juan Antonio de la Cruz Charro|Documentación general, revisión y gestión documental|✔️|✔️|❌|✔️|✔️|✔️|❌|
 
 * ## Ministerio de Front-End y Diseño de la aplicación
 ### Ministro: Francisco Javier Toro Ferreira
@@ -26,6 +27,7 @@ Presentaremos ahora los distintos ministerios encargados de las diferentes parte
 |Alfonso Manuel Rodríguez Romero|Desarrollo front-end|✔️|✔️|❌|✔️|❌|❌|✔️|
 |José Antonio Sosa Cifuentes|Desarrollo front-end|✔️|✔️|❌|✔️|✔️|✔️|✔️|
 |Manuel Recio Real|Diseño general y desarrollo front-end|✔️|✔️|❌|✔️|❌|❌|✔️|
+|Juan Antonio de la Cruz Charro|Desarrollo front-end|✔️|✔️|❌|✔️|✔️|✔️|❌|
 
 * ## Ministerio de Back-End
 ### Ministro: Miguel Bermudo Bayo
