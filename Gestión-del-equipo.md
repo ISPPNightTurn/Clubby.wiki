@@ -37,6 +37,8 @@ Presentaremos ahora los distintos ministerios encargados de las diferentes parte
 |Miguel Bermudo Bayo|Desarrollo back end & Analisis de datos|✔️|✔️|✔️|✔️|❌|✔️|✔️|
 |Victor Rosado Bornes|Desarrollo back end|✔️|✔️|✔️|✔️|❌|❌|✔️|
 |José Luis Caro Bozzino|Desarrollo back end|✔️|✔️|✔️|✔️|❌|❌|✔️|
+|Yassin Lalj El Assri|Desarrollo back end|✔️|✔️|❌|✔️|❌|✔️|✔️|
+
 ---
 
 
