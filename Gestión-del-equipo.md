@@ -28,10 +28,11 @@ Presentaremos ahora los distintos ministerios encargados de las diferentes parte
 |Manuel Recio Real|Diseño general y desarrollo front-end|✔️|✔️|❌|✔️|❌|❌|✔️|
 
 * ## Ministerio de Back-End
-### Ministro: 
+### Ministro: Miguel Bermudo Bayo
 ### Componentes:
 |Nombre y apellidos|Responsabilidad|L|M|X|J|V|S|D|
 |---|---|---|---|---|---|---|---|---|
+|Miguel Bermudo Bayo|Desarrollo back end & Analisis de datos|✔️|✔️|✔️|✔️|❌|✔️|✔️|
 |Victor Rosado Bornes|Desarrollo back end|✔️|✔️|✔️|✔️|❌|❌|✔️|
 |José Luis Caro Bozzino|Desarrollo back end|✔️|✔️|✔️|✔️|❌|❌|✔️|
 ---
