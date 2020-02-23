@@ -29,7 +29,6 @@ Presentaremos ahora los distintos ministerios encargados de las diferentes parte
 |Francisco Javier Toro Ferreira|Diseño general y desarrollo front-end|✔️|❌|❌|✔️|❌|✔️|✔️|
 |Alfonso Manuel Rodríguez Romero|Desarrollo front-end|✔️|✔️|❌|✔️|❌|❌|✔️|
 |José Antonio Sosa Cifuentes|Desarrollo front-end|✔️|✔️|❌|✔️|✔️|✔️|✔️|
-|Manuel Recio Real|Diseño general y desarrollo front-end|✔️|✔️|❌|✔️|❌|❌|✔️|
 |Juan Antonio de la Cruz Charro|Desarrollo front-end|✔️|✔️|❌|✔️|✔️|✔️|❌|
 
 
@@ -42,6 +41,6 @@ Presentaremos ahora los distintos ministerios encargados de las diferentes parte
 |Victor Rosado Bornes|Desarrollo back end|✔️|✔️|✔️|✔️|❌|❌|✔️|
 |José Luis Caro Bozzino|Desarrollo back end|✔️|✔️|✔️|✔️|❌|❌|✔️|
 |Yassin Lalj El Assri|Desarrollo back end|✔️|✔️|❌|✔️|❌|✔️|✔️|
-
+|Manuel Recio Real|Desarrollo back end|✔️|✔️|❌|✔️|❌|❌|✔️|
 ---
 
