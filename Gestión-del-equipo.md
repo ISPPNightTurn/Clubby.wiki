@@ -1,5 +1,5 @@
-# Usaremos esta página para la gestión del equipo de proyecto.
-Hemos adoptado la metodología Scrum para llevar a cabo el proyecto, por tanto tenemos Scrum Master. A parte, tenemos un Project Manager encargado de coordinar a más alto nivel que el Scrum Master a todos los miembros del equipo de proyecto.
+## Usaremos esta página para la gestión del equipo de proyecto.
+Hemos adoptado la metodología SCRUM para llevar a cabo el proyecto, por tanto tenemos Scrum Master. A parte, tenemos un Project Manager encargado de coordinar a más alto nivel que el Scrum Master a todos los miembros del equipo de proyecto.
 ### Project Manager: Raimundo Flores Cabra
 ### Scrum Master: Yassin Lalj El Assri
 ### Presentador: Pablo Palma Ruiz
@@ -8,7 +8,7 @@ Ahora pasamos a detallar la división que hemos seguido dentro del equipo comple
 Hemos repartido responsabilidades a grandes rasgos, aunque todos nos encargaremos de todo en mayor o menor medida, dependiendo de nuestras habilidades personales. Así, aquellos que sean más aptos para la labor documental, dedicarán más tiempo a esto y menos al desarrollo y viceversa. Así aumentamos la productividad de los miembros del equipo de proyecto.
 
 Presentaremos ahora los distintos ministerios encargados de las diferentes partes del proyecto:
-* ## Ministerio de Documentación
+* ## Ministerio de documentación
 ### Ministro:
 ### Componentes
 |Nombre y apellidos|Responsabilidad|L|M|X|J|V|S|D|
@@ -21,7 +21,7 @@ Presentaremos ahora los distintos ministerios encargados de las diferentes parte
 |José Manuel Minuesa Reyes|Documentación general, revisión y gestión documental|❌|✔️|✔️|❌|✔️|✔️|✔️|
 
 
-* ## Ministerio de Front-End y Diseño de la aplicación
+* ## Ministerio de front-end y diseño de la aplicación
 ### Ministro: Francisco Javier Toro Ferreira
 ### Componentes:
 |Nombre y apellidos|Responsabilidad|L|M|X|J|V|S|D|
@@ -32,7 +32,7 @@ Presentaremos ahora los distintos ministerios encargados de las diferentes parte
 |Juan Antonio de la Cruz Charro|Desarrollo front-end|✔️|✔️|❌|✔️|✔️|✔️|❌|
 
 
-* ## Ministerio de Back-End
+* ## Ministerio de back-end
 ### Ministro: Miguel Bermudo Bayo
 ### Componentes:
 |Nombre y apellidos|Responsabilidad|L|M|X|J|V|S|D|
