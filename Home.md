@@ -1,4 +1,4 @@
-# Bienvenidos a la Wiki del proyecto NightTurn.
+# Bienvenidos a la wiki de Clubby
 
 Los miembros participantes en el proyecto son los siguientes:
 |Nombre y apellidos|Usuario de GitHub|Equipo|
