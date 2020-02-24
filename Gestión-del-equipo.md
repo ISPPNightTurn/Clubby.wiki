@@ -37,10 +37,10 @@ Presentaremos ahora los distintos ministerios encargados de las diferentes parte
 ### Componentes:
 |Nombre y apellidos|Responsabilidad|L|M|X|J|V|S|D|
 |---|---|---|---|---|---|---|---|---|
-|Miguel Bermudo Bayo|Desarrollo back end & Analisis de datos|✔️|✔️|✔️|✔️|❌|✔️|✔️|
-|Victor Rosado Bornes|Desarrollo back end|✔️|✔️|✔️|✔️|❌|❌|✔️|
-|José Luis Caro Bozzino|Desarrollo back end|✔️|✔️|✔️|✔️|❌|❌|✔️|
-|Yassin Lalj El Assri|Desarrollo back end|✔️|✔️|❌|✔️|❌|✔️|✔️|
-|Manuel Recio Real|Desarrollo back end|✔️|✔️|❌|✔️|❌|❌|✔️|
+|Miguel Bermudo Bayo|Desarrollo back-end y análisis de datos|✔️|✔️|✔️|✔️|❌|✔️|✔️|
+|Victor Rosado Bornes|Desarrollo back-end|✔️|✔️|✔️|✔️|❌|❌|✔️|
+|José Luis Caro Bozzino|Desarrollo back-end|✔️|✔️|✔️|✔️|❌|❌|✔️|
+|Yassin Lalj El Assri|Desarrollo back-end|✔️|✔️|❌|✔️|❌|✔️|✔️|
+|Manuel Recio Real|Desarrollo back-end|✔️|✔️|❌|✔️|❌|❌|✔️|
 ---
 
