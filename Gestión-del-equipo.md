@@ -1,8 +1,8 @@
 ## Usaremos esta página para la gestión del equipo de proyecto.
 Hemos adoptado la metodología SCRUM para llevar a cabo el proyecto, por tanto tenemos Scrum Master. A parte, tenemos un Project Manager encargado de coordinar a más alto nivel que el Scrum Master a todos los miembros del equipo de proyecto.
 ### Project Manager: Raimundo Flores Cabra
-### Scrum Master: Yassin Lalj El Assri
-### Presentador: Pablo Palma Ruiz
+### SCRUM Master: Yassin Lalj El Assri
+### Speaker: Pablo Palma Ruiz
 Ahora pasamos a detallar la división que hemos seguido dentro del equipo completo de proyecto.
 
 Hemos repartido responsabilidades a grandes rasgos, aunque todos nos encargaremos de todo en mayor o menor medida, dependiendo de nuestras habilidades personales. Así, aquellos que sean más aptos para la labor documental, dedicarán más tiempo a esto y menos al desarrollo y viceversa. Así aumentamos la productividad de los miembros del equipo de proyecto.
