@@ -14,11 +14,11 @@ Presentaremos ahora los distintos ministerios encargados de las diferentes parte
 |Nombre y apellidos|Responsabilidad|L|M|X|J|V|S|D|
 |---|---|---|---|---|---|---|---|---|
 |Pablo Palma Ruiz|Documentación general, revisión y gestión documental|✔️|❌|❌|✔️|❌|❌|✔️|
-|Raimundo Flores|Documentación general, revisión y gestión documental|✔️|✔️|✔️|✔️|❌|❌|✔️|
-|José Antonio Sosa Cifuentes|Documentación general, revisión y gestión documental|✔️|✔️|❌|✔️|✔️|✔️|✔️|
-|Juan Antonio de la Cruz Charro|Documentación general, revisión y gestión documental|✔️|✔️|❌|✔️|✔️|✔️|❌|
-|Rafael Giráldez Liébana|Documentación general, revisión y gestión documental|✔️|✔️|❌|✔️|❌|❌|✔️|
-|José Manuel Minuesa Reyes|Documentación general, revisión y gestión documental|❌|✔️|✔️|❌|✔️|✔️|✔️|
+|Raimundo Flores|Gestión documental|✔️|✔️|✔️|✔️|❌|❌|✔️|
+|José Antonio Sosa Cifuentes|Gestión documental|✔️|✔️|❌|✔️|✔️|✔️|✔️|
+|Juan Antonio de la Cruz Charro|Gestión documental|✔️|✔️|❌|✔️|✔️|✔️|❌|
+|Rafael Giráldez Liébana|Gestión documental|✔️|✔️|❌|✔️|❌|❌|✔️|
+|José Manuel Minuesa Reyes|Gestión documental|❌|✔️|✔️|❌|✔️|✔️|✔️|
 
 
 * ## Ministerio de front-end y diseño de la aplicación
