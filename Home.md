@@ -9,8 +9,8 @@ Los miembros participantes en el proyecto son los siguientes:
 |Rafael Giráldez Liébana|[rafgirlie](https://github.com/rafgirlie)|Documentación/Financiera|
 |Juan Antonio de la Cruz Charro|[Juanant1998](https://github.com/Juanant1998)|Documentación/Front-End|
 |José Antonio Sosa Cifuentes|[ghostedMonster](https://github.com/ghostedMonster)|Documentación/Front-End|
-|Miguel Bermudo Bayo|[Miguel Bermudo](https://github.com/migberbay)|**Back-End**|
-|Jose Luis Caro Bozzino|[joscarboz](https://github.com/joscarboz)|Back-End|
+|Jose Luis Caro Bozzino|[joscarboz](https://github.com/joscarboz)|**Back-End**|
+|Miguel Bermudo Bayo|[Miguel Bermudo](https://github.com/migberbay)|Back-End|
 |Victor Rosado Bornes|[SiiNerGia](https://github.com/SiiNerGia)|Back-End|
 |Manuel Recio Real|[ManuelRecio](https://github.com/ManuelRecio)|Back-End|
 |Yassin Lalj El Assri|[YassinETSII](https://github.com/YassinETSII)|Back-End/**Scrum Master**|
