@@ -18,7 +18,7 @@ Presentaremos ahora los distintos ministerios encargados de las diferentes parte
 |José Antonio Sosa Cifuentes|Gestión documental|✔️|✔️|❌|✔️|✔️|✔️|✔️|
 |Juan Antonio de la Cruz Charro|Gestión documental|✔️|✔️|❌|✔️|✔️|✔️|❌|
 |Rafael Giráldez Liébana|Gestión documental|✔️|✔️|❌|✔️|❌|❌|✔️|
-|José Manuel Minuesa Reyes|Gestión documental|❌|✔️|✔️|❌|✔️|✔️|✔️|
+|José Manuel Minuesa Reyes|Gestión documental y QA|❌|✔️|✔️|❌|✔️|✔️|✔️|
 
 
 * ## Ministerio de front-end y diseño de la aplicación
